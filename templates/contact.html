@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Derex Codes futuristic developer portfolio.">
+  <title>CONTACT // DEREX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css')}}">
+</head>
+
+<body><canvas id="space"></canvas>
+  <div class="noise"></div>
+  <div class="cursor-glow"></div>
+  <header class="nav">
+    <a href="{{ url_for('home') }}" class="logo"><span class="logo-mark">D</span>DEREX<span class="accent">.</span></a>
+    <button class="nav-toggle" aria-label="Open menu">☰</button>
+    <nav id="navMenu">
+      <a href="{{ url_for('about') }}">ABOUT</a><a href="{{ url_for('projects') }}">PROJECTS</a>
+      <a href="{{ url_for('skills') }}">STACK</a><a href="{{ url_for('contact') }}">CONTACT</a>
+    </nav>
+    <a class="nav-cta" href="{{ url_for('contact') }}   ">LET'S BUILD <span>↗</span></a>
+  </header>
+  <main>
+    <section class="page-hero section">
+      <div class="reveal"><span class="section-label">04 / CONTACT</span>
+        <h1>LET'S BUILD<br><em>SOMETHING.</em></h1>
+      </div>
+    </section>
+    <section class="page-content">
+      <div class="contact-section" style="padding:0;border:0">
+        <div class="contact-copy reveal"><span class="eyebrow">DIRECT LINE</span>
+          <h2>READY WHEN<br>YOU ARE.</h2>
+          <p>Reach out through WhatsApp or use the form to show your message on the laptop running this local server.
+          </p>
+          <div class="contact-details">
+            <div class="contact-card"><span>PHONE / WHATSAPP</span><a href="https://wa.me/2349158021488" target="_blank"
+                rel="noopener">09158021488 ↗</a></div>
+          </div>
+        </div>
+        <form id="contactForm" class="contact-form">
+
+    <label>
+        YOUR NAME
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Your name"
+            required
+        >
+    </label>
+
+    <label>
+        YOUR EMAIL
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+        >
+    </label>
+
+    <label>
+        YOUR IDEA
+        <textarea
+            id="message"
+            name="message"
+            placeholder="Tell me about your project..."
+            required
+        ></textarea>
+    </label>
+
+    <button class="btn primary" type="submit">
+        TRANSMIT MESSAGE ↗
+    </button>
+
+    <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+
+</form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="logo"><span class="logo-mark">D</span>DEREX<span class="accent">.</span></div>
+    <p>BUILT WITH CURIOSITY · 2027</p><a href="#">BACK TO TOP </a>
+  </footer>
+  <script src="{{ url_for('static', filename='js/app.js')}}"></script>
+</body>
+
+</html>

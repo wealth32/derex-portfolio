@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Derex Codes futuristic developer portfolio.">
+  <title>PROJECTS // DEREX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css')}}">
+</head>
+
+<body><canvas id="space"></canvas>
+  <div class="noise"></div>
+  <div class="cursor-glow"></div>
+  <header class="nav">
+    <a href="{{ url_for('home') }}" class="logo"><span class="logo-mark">D</span>DEREX<span class="accent">.</span></a>
+    <button class="nav-toggle" aria-label="Open menu">☰</button>
+    <nav id="navMenu">
+      <a href="{{ url_for('home') }}">HOME</a><a href="{{ url_for('about') }}">ABOUT</a><a href="{{ url_for('projects') }}">PROJECTS</a>
+      <a href="{{ url_for('skills') }}">STACK</a><a href="{{ url_for('contact') }}">CONTACT</a>
+    </nav>
+    <a class="nav-cta" href="{{ url_for('contact') }}  ">LET'S BUILD <span>↗</span></a>
+  </header>
+  <main>
+    <section class="page-hero section">
+      <div class="reveal"><span class="section-label">02 / WORK</span>
+        <h1>SELECTED<br><em>PROJECTS.</em></h1>
+      </div>
+    </section>
+    <section class="page-content">
+      <div class="case-study reveal">
+        <div><span class="eyebrow">01 / WEB APP</span></div>
+        <div>
+          <h2>NEXUS OS</h2>
+          <p>A premium command-center interface for digital workflows.</p>
+          <div class="tag-list"><span class="tag">HTML</span><span class="tag">CSS</span><span
+              class="tag">JAVASCRIPT</span></div>
+        </div>
+      </div>
+      <div class="case-study reveal">
+        <div><span class="eyebrow">02 / EXPERIENCE</span></div>
+        <div>
+          <h2>ORBIT</h2>
+          <p>An immersive interactive landing experience built around motion and atmosphere.</p>
+          <div class="tag-list"><span class="tag">UI</span><span class="tag">ANIMATION</span><span
+              class="tag">WEB</span></div>
+        </div>
+      </div>
+      <div class="case-study reveal">
+        <div><span class="eyebrow">03 / TOOL</span></div>
+        <div>
+          <h2>BLACKBOX</h2>
+          <p>A terminal-inspired experimental interface and mystery concept.</p>
+          <div class="tag-list"><span class="tag">PYTHON</span><span class="tag">FLASK</span><span class="tag">JS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="logo"><span class="logo-mark">D</span>DEREX<span class="accent">.</span></div>
+    <p>BUILT WITH CURIOSITY · 2026</p><a href="#">BACK TO TOP ↑</a>
+  </footer>
+  <script src="{{ url_for('static', filename='js/app.js')}}"></script>
+</body>
+
+</html>

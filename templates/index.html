@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Derex Codes — futuristic developer portfolio.">
+  <title>DEREX // DIGITAL PORTFOLIO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css')}}">
+</head>
+<body>
+  <div id="loader">
+    <div class="loader-core"></div>
+    <div class="loader-text">INITIALIZING DEREX_OS <span id="loaderPct">0%</span></div>
+  </div>
+
+  <canvas id="space"></canvas>
+  <div class="noise"></div>
+  <div class="cursor-glow"></div>
+
+  <header class="nav">
+    <a href="#home" class="logo"><span class="logo-mark">D</span>DEREX<span class="accent">.</span></a>
+    <button class="nav-toggle" aria-label="Open menu">☰</button>
+    <nav id="navMenu">
+      
+      <a href="{{ url_for('about') }}">ABOUT</a>
+      <a href="{{ url_for('projects') }}">PROJECTS</a>
+      <a href="{{ url_for('skills') }}">STACK</a>
+      <a href="{{ url_for('contact') }}">CONTACT</a>
+    </nav>
+    <a class="nav-cta" href="{{ url_for('contact') }}  ">LET'S BUILD <span>↗</span></a>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-copy reveal">
+        <div class="status"><i></i> AVAILABLE FOR CREATIVE PROJECTS</div>
+        <p class="kicker">DEVELOPER / CREATOR / BUILDER</p>
+        <h1>BUILDING<br><span class="outline">DIGITAL</span><br>FUTURES.</h1>
+        <p class="hero-description">I design and build ambitious digital experiences with clean code, bold interfaces and a futuristic edge.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="{{ url_for('projects') }}">EXPLORE WORK <span>Go down</span></a>
+          <a class="btn secondary" href="#contact">START A PROJECT</a>
+        </div>
+      </div>
+
+      <div class="hero-orbit reveal">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="orbit orbit-c"></div>
+        <div class="hero-core">
+          <div class="core-inner">D<span>//</span></div>
+          <small>DEREX<br>CORE</small>
+        </div>
+        <div class="orbit-label label-a">CODE</div>
+        <div class="orbit-label label-b">DESIGN</div>
+        <div class="orbit-label label-c">IDEAS</div>
+      </div>
+    </section>
+
+    <div class="ticker"><div>DESIGN · CODE · CREATE · SHIP · REPEAT · DESIGN · CODE · CREATE · SHIP · REPEAT ·</div></div>
+
+    <section id="about" class="section split">
+      <div class="section-label reveal">01 / ABOUT</div>
+      <div class="content reveal">
+        <p class="eyebrow">THE PERSON BEHIND THE SCREEN</p>
+        <h2>I turn <em>ideas</em> into experiences people remember.</h2>
+        <p class="lead">I'm Derex — a developer focused on building modern web experiences that feel fast, intentional and different from the usual template.</p>
+        <div class="metrics">
+          <div><strong data-count="20">0</strong><span>PROJECTS</span></div>
+          <div><strong data-count="12">0</strong><span>TOOLS MASTERED</span></div>
+          <div><strong data-count="100">0</strong><span>% CURIOUS</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="section-top">
+        <div><span class="section-label">02 / SELECTED WORK</span><h2>PROJECTS THAT <em>MOVE.</em></h2></div>
+        <p>Selected concepts and builds. Replace these cards with your real work.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card large reveal">
+          <div class="project-visual visual-one"><span>01</span><div class="visual-ui"><i></i><i></i><i></i><b>NEXUS</b></div></div>
+          <div class="project-info"><div><small>01 / WEB APP</small><h3>NEXUS OS</h3><p>A premium command-center interface for digital workflows.</p></div><span class="arrow">↗</span></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-two"><span>02</span><div class="planet"></div></div>
+          <div class="project-info"><div><small>02 / EXPERIENCE</small><h3>ORBIT</h3><p>An immersive interactive landing experience.</p></div><span class="arrow">↗</span></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-three"><span>03</span><div class="terminal">> build<br>> deploy<br>> create_</div></div>
+          <div class="project-info"><div><small>03 / DEVELOPER TOOL</small><h3>BLACKBOX</h3><p>A playful terminal-inspired project concept.</p></div><span class="arrow">↗</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="stack" class="section stack-section">
+      <div class="section-label reveal">03 / STACK</div>
+      <div class="stack-content reveal">
+        <p class="eyebrow">TOOLS OF THE TRADE</p>
+        <h2>TECHNOLOGY<br>WITHOUT <em>LIMITS.</em></h2>
+        <div class="stack-grid">
+          <div><b>01</b><strong>HTML</strong><span>STRUCTURE</span></div>
+          <div><b>02</b><strong>CSS</strong><span>INTERACTION</span></div>
+          <div><b>03</b><strong>JAVASCRIPT</strong><span>BEHAVIOR</span></div>
+          <div><b>04</b><strong>PYTHON</strong><span>BACKEND</span></div>
+          <div><b>05</b><strong>FLASK</strong><span>WEB APPS</span></div>
+          <div><b>06</b><strong>GIT</strong><span>VERSIONING</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="terminal-section section reveal">
+      <div class="terminal-window">
+        <div class="terminal-bar"><span></span><span></span><span></span><b>DEREX_TERMINAL</b></div>
+        <div class="terminal-body">
+          <p><span class="green">derex@portfolio</span>:~$ whoami</p>
+          <p class="muted">developer / creator / problem solver</p>
+          <p><span class="green">derex@portfolio</span>:~$ status</p>
+          <p class="green">ONLINE — BUILDING SOMETHING NEW...</p>
+          <p><span class="green">derex@portfolio</span>:~$ <span class="blink">_</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="contact-copy reveal">
+        <span class="section-label">04 / CONTACT</span>
+        <h2>HAVE AN IDEA?<br><em>LET'S MAKE IT REAL.</em></h2>
+        <p>Tell me what you're building. Your message will appear on the laptop running this local server.</p>
+      </div>
+      <form id="contactForm" class="contact-form reveal">
+        <label>YOUR NAME<input id="name" required placeholder="Your name"></label>
+        <label>YOUR EMAIL<input id="email" type="email" required placeholder="you@example.com"></label>
+        <label>YOUR IDEA<textarea id="message" required placeholder="Tell me about the project..."></textarea></label>
+        <button class="btn primary" type="submit">TRANSMIT MESSAGE ↗</button>
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo"><span class="logo-mark">D</span>DEREX<span class="accent">.</span></div>
+    <p>BUILT WITH CURIOSITY · 2027</p>
+    <a href="#home">BACK TO TOP </a>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/app.js')}}"></script>
+</body>
+</html>
