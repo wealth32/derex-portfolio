@@ -16,7 +16,7 @@ py -m venv .venv
 
 Open `http://127.0.0.1:5000`. Submissions trigger a Windows popup on the laptop running the server and are saved to `instance/contact_messages.jsonl`. Keep the server running to receive popups.
 
-This app is a Flask application, not a static site. GitHub can host the source repository, but GitHub Pages cannot run Flask or show notifications on your laptop. To use the form, run the app on your laptop; a publicly hosted version needs a Python-capable host, and its notifications would appear on that host instead.
+This app is a Flask application, not a static site. GitHub Pages cannot run Flask or show notifications on your laptop. The local contact form is disabled in the Render deployment because a hosted server cannot display popups on your laptop; use the WhatsApp link on the site for public enquiries. To accept hosted form submissions, configure a real email provider or persistent message store first.
 
 ## Customize
 
@@ -50,4 +50,4 @@ This app is a Flask application, not a static site. GitHub can host the source r
 - `contact.html` Contact
 - WhatsApp: `09158021488` via `https://wa.me/2349158021488`
 
-Contact messages are handled by the Flask server running on your laptop; they are not emailed. If the app is hosted on another computer, the popup and saved message will be on that host instead.
+Contact messages submitted while running locally are displayed on your laptop and saved in `instance/contact_messages.jsonl`. The public Render deployment disables form submission until a durable delivery method is configured.

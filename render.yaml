@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: derex-portfolio
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    healthCheckPath: /health
+    envVars:
+      - key: CONTACT_FORM_ENABLED
+        value: "false"

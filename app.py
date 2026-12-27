@@ -51,8 +51,19 @@ def contact():
   return render_template("contact.html")
 
 
+@app.route("/health")
+def health():
+  return jsonify({"status": "ok"})
+
+
 @app.route("/api/contact", methods=["POST"])
 def receive_contact():
+  if os.environ.get("CONTACT_FORM_ENABLED", "true").lower() != "true":
+      return jsonify({
+          "success": False,
+          "error": "The hosted contact form is not enabled. Please contact me through WhatsApp.",
+      }), 503
+
   data = request.get_json(silent=True)
   if not isinstance(data, dict):
       return jsonify({"success": False, "error": "Invalid JSON request."}), 400
